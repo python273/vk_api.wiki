@@ -37,7 +37,7 @@
 ## Contributing
 * Используйте dev ветку
 * PEP8
-* `¯\_(ツ)_/¯`
+* ¯\\\_(ツ)_/¯
 
 ## Вопросы
 ### Ошибка "Unknown error. Please send bugreport."
