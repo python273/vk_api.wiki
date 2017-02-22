@@ -5,6 +5,9 @@
 * Может автоматически проходить проверку безопасности (ввод номера)
 * Поддержка 2-факторной аутентификации
 * Обработка капчи (Пример: [capthca_handle.py](https://github.com/python273/vk_api/blob/master/examples/capthca_handle.py))
+* Загрузка файлов
+* Фичи для скриптов (см. VkTools)
+* Реализация longpool (см. VkLongPool)
 
 ## Использование
 Если вам нужен просто API wrapper – смотрите пример: [simple_example.py](https://github.com/python273/vk_api/blob/master/examples/simple_example.py)
@@ -12,7 +15,7 @@
 [Документация по методам API](https://vk.com/dev/methods)
 
 ## Фичи
-### Это короткое описание, для подробной информации смотрите docstring у классов/функций
+### Это короткое описание, для подробной информации смотрите docstring'и у классов/функций
 
 ### [vk_upload](https://github.com/python273/vk_api/blob/master/vk_api/vk_upload.py#L12)
 Модуль для загрузки файлов. Пример использования: [upload_photo.py](https://github.com/python273/vk_api/blob/master/examples/upload_photo.py)
@@ -37,6 +40,11 @@
 Обертка над методом execute. Позволяет делать до 25 запросов к API за один запрос к серверу.
 
 Пример: [requests_pool.py](https://github.com/python273/vk_api/blob/master/examples/requests_pool.py)
+
+### [VkLongPool](https://github.com/python273/vk_api/blob/master/vk_api/longpool.py)
+Реализация longpool. Можно использовать для ботов
+
+Пример: [longpool.py](https://github.com/python273/vk_api/blob/master/examples/longpool.py)
 
 ## Contributing
 * GitHub Flow
