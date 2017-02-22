@@ -7,7 +7,7 @@
 * Обработка капчи (Пример: [capthca_handle.py](https://github.com/python273/vk_api/blob/master/examples/capthca_handle.py))
 * Загрузка файлов
 * Фичи для скриптов (см. VkTools)
-* Реализация longpool (см. VkLongPool)
+* Реализация longpoll (см. VkLongPoll)
 
 ## Использование
 Если вам нужен просто API wrapper – смотрите пример: [simple_example.py](https://github.com/python273/vk_api/blob/master/examples/simple_example.py)
@@ -41,8 +41,8 @@
 
 Пример: [requests_pool.py](https://github.com/python273/vk_api/blob/master/examples/requests_pool.py)
 
-### [VkLongPool](https://github.com/python273/vk_api/blob/master/vk_api/longpool.py)
-Реализация longpool. Можно использовать для ботов
+### [VkLongPoll](https://github.com/python273/vk_api/blob/master/vk_api/longpoll.py)
+Реализация longpoll. Можно использовать для ботов
 
 Пример: [longpool.py](https://github.com/python273/vk_api/blob/master/examples/longpool.py)
 
