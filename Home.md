@@ -41,4 +41,4 @@
 ### [VkLongPoll](https://github.com/python273/vk_api/blob/master/vk_api/longpoll.py)
 Реализация longpoll. Можно использовать для ботов
 
-- Пример: [longpoll.py](https://github.com/python273/vk_api/blob/master/examples/longpoll.py)
+- Пример: [бот](https://github.com/python273/vk_api/tree/master/examples/messages_bot), [longpoll.py](https://github.com/python273/vk_api/blob/master/examples/longpoll.py)
